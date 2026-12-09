@@ -8,7 +8,7 @@
 		wpscan --url http://www.smol.thm/ -e vp,u --plugins-detection aggressive --api-token YOUR_TOKEN
 		This gives the users admin, gege, diego, wp, and think, and flags the vulnerable jsmol2wp plugin.
 
-	<img width="1012" height="505" alt="image" src="https://github.com/user-attachments/assets/8103f461-7955-4d2e-87bf-ed394ab11ba8" />
+<img width="1012" height="505" alt="image" src="https://github.com/user-attachments/assets/8103f461-7955-4d2e-87bf-ed394ab11ba8" />
 
 <img width="762" height="502" alt="image" src="https://github.com/user-attachments/assets/159f47d8-38cd-4c46-9795-8f8b6ed410f9" />
 
