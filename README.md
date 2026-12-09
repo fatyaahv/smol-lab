@@ -1,3 +1,17 @@
+<img width="1402" height="687" alt="image" src="https://github.com/user-attachments/assets/8e3aa923-072f-4443-94d1-d591e59bb0c1" />
+		http://IP getdim ve http://www.smol.thm/ yonlendirib server(?dns) xetasi verdi
+		men de /etc/hosts a elave etdim
+
+
+<img width="1467" height="707" alt="image" src="https://github.com/user-attachments/assets/4c60b1a1-8b9d-4d6e-afc4-8dabac9eb005" />
+
+		wpscan --url http://www.smol.thm/ -e vp,u --plugins-detection aggressive --api-token YOUR_TOKEN
+		This gives the users admin, gege, diego, wp, and think, and flags the vulnerable jsmol2wp plugin.
+
+	<img width="1012" height="505" alt="image" src="https://github.com/user-attachments/assets/8103f461-7955-4d2e-87bf-ed394ab11ba8" />
+
+<img width="762" height="502" alt="image" src="https://github.com/user-attachments/assets/159f47d8-38cd-4c46-9795-8f8b6ed410f9" />
+
 <img width="730" height="115" alt="image" src="https://github.com/user-attachments/assets/2f7b2de6-fb92-46dc-b3f8-e4d93949d164" />
 <img width="957" height="663" alt="image" src="https://github.com/user-attachments/assets/0850938d-cff2-4d73-9caf-869993504918" />
 <img width="950" height="308" alt="image" src="https://github.com/user-attachments/assets/0e6d524b-097e-41ff-80dd-c0dc1fef7469" />
